@@ -13,6 +13,7 @@ const items = [
   { label: 'Reservations', href: '#reserve', img: '/images/dining-room-bar.webp' },
   { label: 'Private Events', href: '#events', img: '/images/reception.webp' },
   { label: 'Catering', href: '#catering', img: '/images/signature-platter.webp' },
+  { label: 'Gift Cards & Careers', href: '#more', img: '/images/dining-room-bar.webp' },
   { label: 'Visit Us', href: '#visit', img: '/images/concept-facade.webp' },
 ]
 

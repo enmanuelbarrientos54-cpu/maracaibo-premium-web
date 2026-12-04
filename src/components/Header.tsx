@@ -6,17 +6,19 @@ import { useIntro } from '../context/IntroContext'
 import { FullscreenNav } from './FullscreenNav'
 import { LangToggle } from './LangToggle'
 import { useLang } from '../i18n/LangContext'
+import type { Route } from '../lib/router'
 
 export const primaryNav = [
   { label: 'Menu', href: '#menu' },
-  { label: 'Experience', href: '#experience' },
   { label: 'Reservations', href: '#reserve' },
+  { label: 'Our Story', href: '#story' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Private Events', href: '#events' },
   { label: 'Catering', href: '#catering' },
   { label: 'Visit', href: '#visit' },
 ]
 
-export function Header() {
+export function Header({ route = 'home' }: { route?: Route }) {
   const ref = useRef<HTMLElement>(null)
   const toggleRef = useRef<HTMLButtonElement>(null)
   const [open, setOpen] = useState(false)
@@ -94,13 +96,16 @@ export function Header() {
           </a>
 
           <nav aria-label={t("Primary")} className="hidden min-[1380px]:block">
-            <ul className="flex items-center gap-7 2xl:gap-9">
+            <ul className="flex items-center gap-5 2xl:gap-8">
               {primaryNav.map((item) => (
                 <li key={item.href} data-head>
                   <a
                     href={item.href}
                     onClick={(e) => go(e, item.href)}
-                    className="link-underline whitespace-nowrap py-1 text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-ivory/80 transition-colors hover:text-ivory"
+                    aria-current={item.href === '#' + route ? 'page' : undefined}
+                    className={`link-underline whitespace-nowrap py-1 text-[0.66rem] font-semibold uppercase tracking-[0.2em] transition-colors hover:text-ivory ${
+                      item.href === '#' + route ? 'text-brass' : 'text-ivory/80'
+                    }`}
                   >
                     {t(item.label)}
                   </a>
@@ -118,7 +123,7 @@ export function Header() {
               href={links.order}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-ghost hidden whitespace-nowrap !min-h-10 !px-5 !text-[0.64rem] md:inline-flex"
+              className="btn btn-ghost hidden whitespace-nowrap !min-h-10 !px-5 !text-[0.64rem] md:max-[1379px]:inline-flex min-[1800px]:inline-flex"
             >
               {t('Order Online')}<span className="sr-only"> {t('(opens in a new tab)')}</span>
             </a>

@@ -156,7 +156,7 @@ export function MacawFlight() {
         scrollTrigger: {
           trigger: st,
           start: 'top top',
-          end: '+=260%',
+          end: '+=200%',
           pin: true,
           scrub: 0.4,
           onUpdate: (self) => {

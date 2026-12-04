@@ -18,7 +18,7 @@ export function Signature() {
     const mm = gsap.matchMedia()
     mm.add('(min-width: 768px)', () => {
       const tl = gsap.timeline({
-        scrollTrigger: { trigger: ref.current, start: 'top top', end: '+=170%', scrub: 0.8, pin: q('.sig-stage')[0] },
+        scrollTrigger: { trigger: ref.current, start: 'top top', end: '+=120%', scrub: 0.8, pin: q('.sig-stage')[0] },
       })
       tl.fromTo(
         q('.sig-frame'),

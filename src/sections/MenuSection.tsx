@@ -272,7 +272,7 @@ function DishCard({ item, index, onOpen }: { item: MenuItem; index: number; onOp
         type="button"
         onClick={onOpen}
         aria-haspopup="dialog"
-        className="relative flex aspect-[4/5] w-full flex-col overflow-hidden rounded-[2px] border border-ivory/[0.08] bg-cocoa/60 p-6 text-left transition-[border-color,transform] duration-700 [transition-timing-function:var(--ease-soft)] hover:-translate-y-1 hover:border-brass/50 md:p-7"
+        className="relative flex w-full flex-col overflow-hidden rounded-[2px] border border-ivory/[0.08] bg-cocoa/60 p-5 text-left sm:aspect-[4/5] sm:p-6 transition-[border-color,transform] duration-700 [transition-timing-function:var(--ease-soft)] hover:-translate-y-1 hover:border-brass/50 md:p-7"
       >
         {item.image ? (
           <img
@@ -286,7 +286,7 @@ function DishCard({ item, index, onOpen }: { item: MenuItem; index: number; onOp
             <span className="lattice absolute inset-0 opacity-0 transition-opacity duration-700 group-hover:opacity-60" />
             <Motif
               kind={group.motif}
-              className="absolute left-1/2 top-[40%] h-[46%] -translate-x-1/2 -translate-y-1/2 text-brass/70 transition-transform duration-[1400ms] [transition-timing-function:var(--ease-soft)] group-hover:rotate-[8deg] group-hover:scale-110"
+              className="absolute right-4 top-1/2 h-16 -translate-y-1/2 text-brass/40 sm:left-1/2 sm:right-auto sm:top-[40%] sm:h-[46%] sm:-translate-x-1/2 sm:text-brass/70 transition-transform duration-[1400ms] [transition-timing-function:var(--ease-soft)] group-hover:rotate-[8deg] group-hover:scale-110"
             />
           </>
         )}
@@ -299,8 +299,8 @@ function DishCard({ item, index, onOpen }: { item: MenuItem; index: number; onOp
           </span>
         </span>
 
-        <span className="relative mt-auto block">
-          <span className="block font-display text-[1.9rem] font-light leading-[1.05] tracking-[-0.01em] text-ivory md:text-[2.1rem]">
+        <span className="relative mt-3 block pr-16 sm:mt-auto sm:pr-0">
+          <span className="block font-display text-[1.5rem] font-light leading-[1.05] tracking-[-0.01em] text-ivory sm:text-[1.9rem] md:text-[2.1rem]">
             {item.name}
           </span>
           {sub && (

@@ -1,5 +1,6 @@
 import Lenis from 'lenis'
 import { gsap, ScrollTrigger, prefersReducedMotion } from './gsap'
+import { goTo } from './router'
 
 let lenis: Lenis | null = null
 
@@ -33,9 +34,14 @@ const headerOffset = () => (window.innerWidth < 768 ? -64 : -80)
 
 export function scrollToTarget(target: string | HTMLElement, opts: { immediate?: boolean } = {}) {
   const el = typeof target === 'string' ? document.querySelector<HTMLElement>(target) : target
-  if (!el) return
+  if (!el) {
+    // not on this view (e.g. #events lives on its own page): let the router open it
+    if (typeof target === 'string' && target.startsWith('#')) goTo(target)
+    return
+  }
   if (lenis) {
-    lenis.scrollTo(el, { offset: headerOffset(), duration: opts.immediate ? 0 : 1.6, immediate: opts.immediate })
+    if (opts.immediate) lenis.resize()
+    lenis.scrollTo(el, { offset: headerOffset(), duration: opts.immediate ? 0 : 1.6, immediate: opts.immediate, force: true })
   } else {
     const y = el.getBoundingClientRect().top + window.scrollY + headerOffset()
     window.scrollTo({ top: y, behavior: opts.immediate || prefersReducedMotion() ? 'auto' : 'smooth' })

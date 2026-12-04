@@ -1,5 +1,9 @@
 /** Spanish translations, keyed by the English source text used in t(). */
 export const es: Record<string, string> = {
+  "Breadcrumb": "Ruta de navegación",
+  "Back to home": "Volver al inicio",
+  "Continue": "Seguir explorando",
+  "Gift Cards & Careers": "Tarjetas de regalo y empleo",
   "Private design demonstration prepared for Maracaibo — not the restaurant’s official website. Ordering, reservations, gift cards, careers and inquiries link to the restaurant’s existing official services.": "Demostración de diseño privada preparada para Maracaibo; no es la web oficial del restaurante. Los pedidos, reservas, tarjetas de regalo, empleo y consultas enlazan con los servicios oficiales del restaurante.",
   "Film: a blue-and-yellow macaw flies over the Maracaibo bridge, takes a cachapa and flies away into the sunset.": "Película: una guacamaya azul y amarilla sobrevuela el puente de Maracaibo, toma una cachapa y se aleja volando hacia el atardecer.",
   "Lake Maracaibo, Venezuela": "Lago de Maracaibo, Venezuela",
