@@ -250,9 +250,6 @@ export function MacawFlight() {
         <div className="absolute inset-x-[clamp(1.25rem,4vw,3.5rem)] bottom-6 z-10 hidden h-px bg-ivory/15 md:block" aria-hidden>
           <div className="mw-bar h-px origin-left scale-x-0 bg-brass" />
         </div>
-        <span className="absolute right-[clamp(1.25rem,4vw,3.5rem)] top-[calc(5.5rem+env(safe-area-inset-top))] z-10 rounded-full bg-ink/50 px-3 py-1 text-[0.56rem] uppercase tracking-[0.2em] text-ivory/70 md:top-auto md:bottom-10">
-          {t('Concept film · AI-rendered')}
-        </span>
 
         {/* the held last frame sinks into the next section */}
         <div className="mw-end-shade pointer-events-none absolute inset-x-0 bottom-0 h-[45%] bg-gradient-to-t from-ink via-ink/60 to-transparent opacity-0" />

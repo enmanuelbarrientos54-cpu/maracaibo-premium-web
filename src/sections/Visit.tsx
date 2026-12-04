@@ -97,9 +97,6 @@ export function Visit() {
                 </button>
                 <p className="max-w-xs text-xs text-sand">{t('Loads Google Maps. Nothing is loaded from Google until you ask.')}</p>
               </div>
-              <span className="absolute bottom-3 left-3 rounded-full bg-ink/60 px-3 py-1 text-[0.58rem] uppercase tracking-[0.2em] text-ivory/70 backdrop-blur">
-                {t('Concept still · AI-rendered')}
-              </span>
             </div>
           )}
         </div>

@@ -1,5 +1,6 @@
 /** Spanish translations, keyed by the English source text used in t(). */
 export const es: Record<string, string> = {
+  "Private design demonstration prepared for Maracaibo — not the restaurant’s official website. Ordering, reservations, gift cards, careers and inquiries link to the restaurant’s existing official services.": "Demostración de diseño privada preparada para Maracaibo; no es la web oficial del restaurante. Los pedidos, reservas, tarjetas de regalo, empleo y consultas enlazan con los servicios oficiales del restaurante.",
   "Film: a blue-and-yellow macaw flies over the Maracaibo bridge, takes a cachapa and flies away into the sunset.": "Película: una guacamaya azul y amarilla sobrevuela el puente de Maracaibo, toma una cachapa y se aleja volando hacia el atardecer.",
   "Lake Maracaibo, Venezuela": "Lago de Maracaibo, Venezuela",
   "From the Maracaibo Bridge": "Del Puente de Maracaibo",
@@ -52,10 +53,8 @@ export const es: Record<string, string> = {
   "Close dish details": "Cerrar detalles del plato",
   "Close menu": "Cerrar menú",
   "Cold drinks": "Bebidas frías",
-  "Concept film · AI-rendered": "Película conceptual · generada con IA",
   "Concept rendering of the Maracaibo façade at dusk with its illuminated M canopy.": "Recreación conceptual de la fachada de Maracaibo al atardecer, con su marquesina de la M iluminada.",
   "Concept rendering of the arched vestibule with tropical plants.": "Recreación conceptual del vestíbulo en arco con plantas tropicales.",
-  "Concept still · AI-rendered": "Imagen conceptual · generada con IA",
   "Contact": "Contacto",
   "Contact page": "Página de contacto",
   "Current events and announcements are published on the official events page — check there for the latest dates.": "Los eventos y anuncios se publican en la página oficial de eventos; consulta allí las fechas más recientes.",
@@ -142,7 +141,6 @@ export const es: Record<string, string> = {
   "Prices and availability follow the official menu at maracaibonj.com and may change. Dishes without a confirmed price show “See official menu”.": "Los precios y la disponibilidad siguen el menú oficial de maracaibonj.com y pueden cambiar. Los platos sin precio confirmado muestran «Ver menú oficial».",
   "Primary": "Principal",
   "Private Events": "Eventos privados",
-  "Private design demonstration prepared for Maracaibo — not the restaurant’s official website. Ordering, reservations, gift cards, careers and inquiries link to the restaurant’s existing official services. The introduction film and images marked “concept” are AI-rendered visualisations, not documentary footage.": "Demostración de diseño privada preparada para Maracaibo; no es la web oficial del restaurante. Los pedidos, reservas, tarjetas de regalo, empleo y consultas enlazan con los servicios oficiales del restaurante. La película de introducción y las imágenes marcadas como «conceptual» son recreaciones generadas con IA, no grabaciones reales.",
   "Purchase a physical gift card directly at the restaurant, or send an e-gift card online — delivered instantly or on a scheduled date of your choice.": "Compra una tarjeta de regalo física en el restaurante o envía una tarjeta digital en línea, al instante o en la fecha que elijas.",
   "Quick actions": "Acciones rápidas",
   "Read more on the official site": "Leer más en la web oficial",

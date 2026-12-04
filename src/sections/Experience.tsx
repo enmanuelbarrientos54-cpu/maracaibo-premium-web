@@ -12,7 +12,6 @@ interface Panel {
   alt: string
   title: string
   text: string
-  /** AI-rendered concept stills are always labelled as such. */
   concept?: boolean
   ratio: string
 }
@@ -142,11 +141,6 @@ export function Experience() {
               <figure>
                 <div className="relative aspect-[16/10] overflow-hidden rounded-[2px] shadow-[0_50px_90px_-40px_rgba(0,0,0,0.9)] [-webkit-box-reflect:below_6px_linear-gradient(transparent_72%,rgba(0,0,0,0.22))]">
                   <img src={p.src} alt={t(p.alt)} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
-                  {p.concept && (
-                    <span className="absolute bottom-3 left-3 rounded-full bg-ink/60 px-3 py-1 text-[0.58rem] uppercase tracking-[0.2em] text-ivory/80">
-                      {t('Concept still · AI-rendered')}
-                    </span>
-                  )}
                 </div>
                 <figcaption className="cf-caption mt-8 text-center opacity-0">
                   <span className="block font-display text-3xl font-light text-ivory">{t(p.title)}</span>
@@ -178,11 +172,6 @@ export function Experience() {
               <figure>
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[2px]">
                   <img src={p.src} alt={t(p.alt)} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
-                  {p.concept && (
-                    <span className="absolute bottom-3 left-3 rounded-full bg-ink/60 px-3 py-1 text-[0.58rem] uppercase tracking-[0.2em] text-ivory/80">
-                      {t('Concept still · AI-rendered')}
-                    </span>
-                  )}
                 </div>
                 <figcaption className="mt-5 flex gap-5">
                   <span className="font-display text-sm text-brass">{String(i + 1).padStart(2, '0')}</span>

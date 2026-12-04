@@ -110,7 +110,7 @@ export function Footer() {
         <div className="mt-10 flex flex-col gap-4 border-t border-ivory/10 pt-6 text-[0.66rem] leading-relaxed text-mute md:flex-row md:items-start md:justify-between">
           <p className="max-w-2xl">
             {t(
-              'Private design demonstration prepared for Maracaibo — not the restaurant’s official website. Ordering, reservations, gift cards, careers and inquiries link to the restaurant’s existing official services. The introduction film and images marked “concept” are AI-rendered visualisations, not documentary footage.',
+              'Private design demonstration prepared for Maracaibo — not the restaurant’s official website. Ordering, reservations, gift cards, careers and inquiries link to the restaurant’s existing official services.',
             )}
           </p>
           <p className="shrink-0">© {new Date().getFullYear()} Maracaibo · Union City, NJ</p>

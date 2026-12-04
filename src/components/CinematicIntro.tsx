@@ -263,16 +263,10 @@ export function CinematicIntro() {
               <span className="mr-3 inline-block h-px w-8 translate-y-[-3px] bg-brass align-middle" />
               {t(CAPTIONS[caption].text)}
             </p>
-            <p className="hidden text-[0.62rem] uppercase tracking-[0.22em] text-ivory/45 sm:block">
-              {t('Concept film · AI-rendered')}
-            </p>
           </div>
           <div className="h-px w-full bg-ivory/15">
             <div ref={progress} className="h-px origin-left bg-brass" style={{ transform: 'scaleX(0)' }} />
           </div>
-          <p className="mt-3 text-[0.6rem] uppercase tracking-[0.22em] text-ivory/45 sm:hidden">
-            {t('Concept film · AI-rendered')}
-          </p>
         </div>
 
         {phase === 'blocked' && (
