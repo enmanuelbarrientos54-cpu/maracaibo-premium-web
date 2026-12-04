@@ -41,16 +41,12 @@ export function Header({ route = 'home' }: { route?: Route }) {
     }
   }, [revealed])
 
-  // Solid background after the hero; hide on scroll-down, show on scroll-up
+  // The bar is always visible; after the hero it gets a solid, blurred background
   useEffect(() => {
     const el = ref.current
     if (!el) return
-    // After a language switch the page re-measures and restores scroll; keep the header (and its toggle) in view.
-    let holdUntil = 0
-    const hold = () => {
-      holdUntil = performance.now() + 1500
-      gsap.to(el, { yPercent: 0, duration: 0.4, ease: 'power3.out', overwrite: 'auto' })
-    }
+    // Safety: whatever happens (language switch, page change), the bar is shown.
+    const hold = () => gsap.to(el, { yPercent: 0, duration: 0.4, ease: 'power3.out', overwrite: 'auto' })
     window.addEventListener('mcb:hold-header', hold)
     const st = ScrollTrigger.create({
       start: 0,
@@ -58,8 +54,7 @@ export function Header({ route = 'home' }: { route?: Route }) {
       onUpdate: (self) => {
         const y = self.scroll()
         setSolid(y > window.innerHeight * 0.6)
-        const hide = performance.now() > holdUntil && self.direction === 1 && y > window.innerHeight * 0.9
-        gsap.to(el, { yPercent: hide ? -110 : 0, duration: 0.6, ease: 'power3.out', overwrite: 'auto' })
+        // the bar stays visible at all times (logo, navigation, language and Reserve always within reach)
       },
     })
     return () => {
